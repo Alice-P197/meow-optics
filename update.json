@@ -1,8 +1,8 @@
 {
-    "versionCode": 163,
-    "versionName": "2.0.0-test.75",
-    "url": "https://github.com/Alice-P197/meow-optics/releases/download/v163-test75/MeowOptics-v163-test75.apk",
-    "size": 76078185,
-    "sha256": "81ee8ea58425001d5081058fc2e4b3f8300e459b47bd4d47f577f5bc6b0e9c89",
-    "notes": "2.0.0-test.75：长期记忆与对话共用同一份数据，保存在本机加密存储里，对话每轮可读，界面查看需要口令；手册追加内容时原文保留，运行结果图直接写进词条，不再依赖临时地址；Markdown 的粗体、不带空格的标题与分隔线正常显示；长文本、表格与公式不再顶出卡片；设置页的头像与权限按钮点按有明确反馈；对话消息可逐条复制，导出支持 Markdown、渲染后的 HTML 与链接。"
+    "versionCode":  168,
+    "versionName":  "2.0.0-test.80",
+    "url":  "https://github.com/Alice-P197/meow-optics/releases/download/v168-test80/MeowOptics-v168-test80.apk",
+    "size":  76082347,
+    "sha256":  "44c649a3477608e05c58a89ba6a0235f3b2d393417d9a2ae7794dee363df5a49",
+    "notes":  "2.0.0-test.80：助手可读取本机当前日期、时间、时区与本次会话时长，并按网络地址给出城市级位置（非 GPS）；产物区支持搜索、排序与筛选，图片带缩略图；任务进度卡逐条显示步骤状态，可拖动到屏幕任意一侧并记住位置；历史对话可直接点开、改名与删除；多工具并行调用不再中断。"
 }
