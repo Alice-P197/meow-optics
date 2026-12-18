@@ -1,5 +1,7 @@
 # 光学宝典 · Meow Optics
 
+> 更多项目与工具入口：[小黑喵HUB](https://alice-p197.github.io/)
+
 手机端光学设计与仿真工作台：手册检索、公式计算器、Optiland 镜头设计与追迹、技能库与模板库，接自己的大模型。配套「光屿」服务端承担重计算与模型调度。
 
 - 官网：https://alice-p197.github.io/meow-optics/
